@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- REPLACE: firm name appears in <title>, meta description, header, footer -->
+<title>Andina Pathways — Ecuadorian Residency & Citizenship Consulting</title>
+<meta name="description" content="Independent guidance through every stage of Ecuadorian residency and naturalization. One flat fee per person, lower rates for families and groups.">
+<meta property="og:title" content="Andina Pathways — Ecuadorian Residency & Citizenship">
+<meta property="og:description" content="From your first visa to an Ecuadorian passport. One flat fee, one point of contact.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F1E2E;
+    --navy:#143A5A;
+    --navy-deep:#0C2237;
+    --blue:#2C6E9B;
+    --wash:#F2F5F8;
+    --line:#D9E1E9;
+    --white:#FFFFFF;
+    --brass:#C08A2E;
+    --muted:#5A6B7C;
+    --serif:"Spectral",Georgia,"Times New Roman",serif;
+    --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --wrap:1140px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--white);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+
+  /* ---------- shared type ---------- */
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--brass);
+    margin:0 0 18px;
+  }
+  .eyebrow--muted{color:var(--muted)}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0}
+  h2{font-size:clamp(28px,4vw,40px);line-height:1.15}
+  h3{font-size:20px;line-height:1.3}
+  .lede{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:60ch;margin:16px 0 0}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;gap:28px;height:74px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);margin-right:auto}
+  .seal{width:30px;height:30px;flex:none}
+  .brand-name{font-family:var(--serif);font-size:19px;font-weight:600;letter-spacing:.01em}
+  .nav{display:flex;gap:26px}
+  .nav a{
+    font-size:14.5px;color:var(--ink);text-decoration:none;font-weight:500;
+    padding-bottom:2px;border-bottom:1.5px solid transparent;
+  }
+  .nav a:hover{border-bottom-color:var(--brass)}
+
+  .btn{
+    display:inline-block;font-family:var(--sans);font-size:15px;font-weight:500;
+    padding:12px 22px;border-radius:2px;text-decoration:none;border:1.5px solid transparent;
+    cursor:pointer;transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .btn--solid{background:var(--navy);color:var(--white)}
+  .btn--solid:hover{background:var(--navy-deep)}
+  .btn--ghost{border-color:var(--line);color:var(--ink);background:transparent}
+  .btn--ghost:hover{border-color:var(--navy);background:var(--wash)}
+  .btn--sm{padding:9px 17px;font-size:14px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--navy-deep);
+    color:var(--white);
+    padding:104px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      repeating-linear-gradient(115deg,rgba(255,255,255,.028) 0 1px,transparent 1px 9px);
+  }
+  .hero-inner{position:relative;z-index:1}
+  .hero h1{
+    font-size:clamp(38px,6.2vw,66px);
+    line-height:1.04;
+    letter-spacing:-.025em;
+    max-width:15ch;
+    color:var(--white);
+  }
+  .hero h1 em{font-style:italic;color:#9FC4DE}
+  .hero .lede{color:#B7CADA;max-width:52ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .hero .btn--solid{background:var(--brass);color:#20180A;font-weight:600}
+  .hero .btn--solid:hover{background:#D49B39}
+  .hero .btn--ghost{border-color:rgba(255,255,255,.32);color:#fff}
+  .hero .btn--ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+
+  .facts{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    margin-top:76px;border-top:1px solid rgba(255,255,255,.16);
+  }
+  .fact{padding:24px 26px 30px;border-right:1px solid rgba(255,255,255,.16)}
+  .fact:first-child{padding-left:0}
+  .fact:last-child{border-right:0}
+  .fact-num{font-family:var(--serif);font-size:31px;color:var(--white);line-height:1.1}
+  .fact-lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#8FA9BF;margin-top:7px}
+
+  /* ---------- sections ---------- */
+  section{padding:96px 0}
+  .sec-wash{background:var(--wash)}
+  .sec-head{max-width:64ch;margin-bottom:56px}
+
+  /* ---------- pathway (signature) ---------- */
+  .track{position:relative;padding-left:0}
+  .stage{
+    position:relative;
+    display:grid;
+    grid-template-columns:150px 1fr;
+    gap:36px;
+    padding:32px 0 36px 46px;
+    border-top:1px solid var(--line);
+  }
+  .stage:last-child{border-bottom:1px solid var(--line)}
+  .track::before{
+    content:"";position:absolute;left:9px;top:14px;bottom:14px;width:1.5px;background:var(--line);
+  }
+  .stage::before{
+    content:"";position:absolute;left:3px;top:38px;
+    width:14px;height:14px;border-radius:50%;
+    background:var(--white);border:2.5px solid var(--brass);
+  }
+  .stage-when{
+    font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;
+    color:var(--navy);text-transform:uppercase;padding-top:4px;
+  }
+  .stage-when span{display:block;color:var(--muted);text-transform:none;letter-spacing:0;margin-top:5px;font-size:12px}
+  .stage h3{margin-bottom:9px}
+  .stage p{margin:0;color:var(--muted);max-width:62ch}
+
+  /* ---------- included ---------- */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .list{list-style:none;margin:0;padding:0}
+  .list li{
+    position:relative;padding:13px 0 13px 30px;border-bottom:1px solid var(--line);font-size:16px;
+  }
+  .list li::before{
+    content:"";position:absolute;left:0;top:21px;width:11px;height:2px;background:var(--brass);
+  }
+  .list--out li::before{background:var(--line)}
+  .list--out li{color:var(--muted)}
+  .col-title{
+    font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--navy);padding-bottom:12px;border-bottom:2px solid var(--navy);margin-bottom:6px;
+  }
+
+  /* ---------- fees ---------- */
+  .fees{border:1px solid var(--line);background:var(--white)}
+  .fee-row{
+    display:grid;grid-template-columns:1.5fr 1fr 1fr;
+    align-items:center;gap:20px;
+    padding:22px 28px;border-bottom:1px solid var(--line);
+  }
+  .fee-row:last-child{border-bottom:0}
+  .fee-head{
+    background:var(--navy);color:var(--white);
+    font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  }
+  .fee-row--best{background:#FBF7EE;box-shadow:inset 3px 0 0 var(--brass)}
+  .fee-who{font-family:var(--serif);font-size:19px;font-weight:600}
+  .fee-who small{display:block;font-family:var(--sans);font-size:13.5px;font-weight:400;color:var(--muted);margin-top:3px}
+  .fee-each{font-family:var(--mono);font-size:21px;color:var(--navy);font-weight:500}
+  .fee-total{font-family:var(--mono);font-size:15px;color:var(--muted);text-align:right}
+  .fee-note{
+    margin:22px 0 0;font-size:14.5px;color:var(--muted);max-width:70ch;
+    padding-left:16px;border-left:2px solid var(--brass);
+  }
+
+  /* ---------- audience ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{background:var(--white);border:1px solid var(--line);padding:32px 28px 34px}
+  .card h3{margin-bottom:10px}
+  .card p{margin:0;color:var(--muted);font-size:15.5px}
+  .card-tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);margin-bottom:14px}
+
+  /* ---------- faq ---------- */
+  .faq{max-width:820px}
+  details{border-bottom:1px solid var(--line)}
+  summary{
+    cursor:pointer;list-style:none;padding:22px 40px 22px 0;position:relative;
+    font-family:var(--serif);font-size:19px;font-weight:600;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";position:absolute;right:6px;top:20px;
+    font-family:var(--mono);font-size:20px;color:var(--brass);
+  }
+  details[open] summary::after{content:"\2013"}
+  details p{margin:0 0 24px;color:var(--muted);max-width:66ch}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--navy-deep);color:var(--white)}
+  .contact h2{color:var(--white)}
+  .contact .lede{color:#B7CADA}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+  .field{margin-bottom:18px}
+  label{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#9FB6C8;margin-bottom:7px}
+  input,select,textarea{
+    width:100%;font-family:var(--sans);font-size:16px;color:var(--white);
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);
+    border-radius:2px;padding:12px 14px;
+  }
+  select option{color:var(--ink)}
+  input:focus,select:focus,textarea:focus{border-color:var(--brass);background:rgba(255,255,255,.1)}
+  textarea{min-height:112px;resize:vertical}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .form-btn{background:var(--brass);color:#20180A;border:0;font-weight:600;width:100%;padding:15px;font-size:16px;border-radius:2px;cursor:pointer}
+  .form-btn:hover{background:#D49B39}
+  .form-fine{font-size:13px;color:#8FA9BF;margin:14px 0 0}
+  .hp{position:absolute;left:-9999px}
+  .contact-aside dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#8FA9BF;margin-top:26px}
+  .contact-aside dd{margin:6px 0 0;font-size:16.5px}
+  .contact-aside dd a{color:#9FC4DE}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:var(--ink);color:#8FA9BF;padding:52px 0 60px;font-size:14px}
+  .foot-top{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .foot-top .brand-name{color:var(--white)}
+  .foot-nav{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-nav a{color:#8FA9BF;text-decoration:none}
+  .foot-nav a:hover{color:var(--white)}
+  .disclaimer{margin:26px 0 0;max-width:78ch;line-height:1.7}
+
+  /* ---------- motion ---------- */
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    *{animation:none!important}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .nav{display:none}
+    .cols,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .cards{grid-template-columns:1fr}
+    section{padding:70px 0}
+    .hero{padding-top:72px}
+    .facts{grid-template-columns:1fr;margin-top:52px}
+    .fact{border-right:0;border-bottom:1px solid rgba(255,255,255,.16);padding-left:0}
+    .fact:last-child{border-bottom:0}
+    .stage{grid-template-columns:1fr;gap:12px;padding-left:38px}
+    .fee-row{grid-template-columns:1fr;gap:6px;text-align:left}
+    .fee-total{text-align:left}
+    .fee-head{display:none}
+    .field-row{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">
+      <svg class="seal" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.25" fill="none" stroke="#C08A2E" stroke-width="1.5"/>
+        <circle cx="20" cy="20" r="14" fill="none" stroke="#143A5A" stroke-width="1"/>
+        <path d="M11 25.5 L17 15.5 L20.5 21 L24 12.5 L29 25.5 Z" fill="#143A5A"/>
+      </svg>
+      <!-- REPLACE: firm name -->
+      <span class="brand-name">Andina Pathways</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#pathway">The pathway</a>
+      <a href="#included">What's included</a>
+      <a href="#fees">Fees</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn--solid btn--sm" href="#contact">Book a consultation</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Ecuador · Residency &amp; Naturalization</p>
+    <h1>From your first visa to an <em>Ecuadorian passport.</em></h1>
+    <p class="lede">One consultant, one flat fee, and a filing calendar that runs the whole three-year route — visa category, cédula, permanent residency, naturalization.</p>
+    <div class="hero-actions">
+      <a class="btn btn--solid" href="#contact">Book a consultation</a>
+      <a class="btn btn--ghost" href="#pathway">See the four stages</a>
+    </div>
+
+    <div class="facts">
+      <div class="fact">
+        <div class="fact-num">4 stages</div>
+        <div class="fact-lab">Visa · Cédula · Permanent · Citizenship</div>
+      </div>
+      <div class="fact">
+        <div class="fact-num">~3 years</div>
+        <div class="fact-lab">Legal residency before naturalization</div>
+      </div>
+      <div class="fact">
+        <div class="fact-num">$4,000</div>
+        <div class="fact-lab">Per person — less for every person you bring</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PATHWAY ============ -->
+<section id="pathway">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The pathway</p>
+      <h2>Four stages, in order. Nothing skipped.</h2>
+      <p class="lede">Ecuadorian citizenship comes through naturalization, and naturalization comes after residency. Anyone promising a passport in ninety days is selling you something else. Here is the actual route.</p>
+    </div>
+
+    <div class="track">
+
+      <article class="stage reveal">
+        <div class="stage-when">Stage one<span>4–8 weeks</span></div>
+        <div>
+          <h3>Qualify and prepare</h3>
+          <p>We work out which visa category actually fits you — pension income, investment, professional degree, remote work, or family ties — then build the document pack behind it: apostilles, certified Spanish translations, police records, and proof of income or funds. If you don't qualify yet, you hear that before you spend anything.</p>
+        </div>
+      </article>
+
+      <article class="stage reveal">
+        <div class="stage-when">Stage two<span>2 years</span></div>
+        <div>
+          <h3>Temporary residency</h3>
+          <p>Your application is filed with the Ecuadorian authorities and, once approved, the visa is registered and your cédula — the national ID that makes ordinary life possible here — is issued. This is where the residency clock starts, and it's the stage most people get wrong on their own.</p>
+        </div>
+      </article>
+
+      <article class="stage reveal">
+        <div class="stage-when">Stage three<span>From month 21</span></div>
+        <div>
+          <h3>Permanent residency</h3>
+          <p>Applied for before the temporary visa expires, not after. Absence rules apply throughout, and days out of the country are counted — we track yours so a long trip home doesn't quietly reset years of progress.</p>
+        </div>
+      </article>
+
+      <article class="stage reveal">
+        <div class="stage-when">Stage four<span>From year 3</span></div>
+        <div>
+          <h3>Naturalization</h3>
+          <p>The citizenship application itself, plus the Spanish and civics interview you'll sit for — we prepare you for both. Ecuador permits dual nationality, so becoming Ecuadorian does not require giving up the passport you already hold.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ INCLUDED ============ -->
+<section class="sec-wash" id="included">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Scope</p>
+      <h2>What the fee covers — and what it doesn't.</h2>
+      <p class="lede">The fee is for guidance, preparation, and filing across all four stages. Third-party costs are paid at cost, directly by you, and we tell you what they are up front.</p>
+    </div>
+
+    <div class="cols">
+      <div>
+        <div class="col-title">Included in your fee</div>
+        <ul class="list">
+          <li>Visa category assessment and honest eligibility review</li>
+          <li>Complete document checklist, tailored to your category</li>
+          <li>Apostille and certified translation coordination</li>
+          <li>Application preparation and filing</li>
+          <li>Cédula registration and civil registry appointments</li>
+          <li>Travel-day tracking across the full residency period</li>
+          <li>Conversion to permanent residency at month 21</li>
+          <li>Naturalization filing and interview preparation</li>
+          <li>Bilingual support by email and scheduled calls throughout</li>
+        </ul>
+      </div>
+      <div>
+        <div class="col-title">Paid separately, at cost</div>
+        <ul class="list list--out">
+          <li>Government filing and visa fees</li>
+          <li>Apostille and certified translation charges</li>
+          <li>Notary, courier, and civil registry fees</li>
+          <li>Your own travel and accommodation</li>
+          <li>The pension income or investment capital your visa category requires</li>
+          <li>Licensed attorney fees, where a filing requires one</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEES ============ -->
+<section id="fees">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Fees</p>
+      <h2>One flat fee per person. It drops as your group grows.</h2>
+      <p class="lede">Most of the work on a second or third application is shared with the first, so the price reflects that. Spouses, children, parents, and friends travelling together all count toward the same tier.</p>
+    </div>
+
+    <!-- REPLACE: pricing tiers if the client's numbers differ -->
+    <div class="fees">
+      <div class="fee-row fee-head">
+        <div>Group size</div>
+        <div>Per person</div>
+        <div style="text-align:right">Total</div>
+      </div>
+
+      <div class="fee-row">
+        <div class="fee-who">One person<small>Individual application</small></div>
+        <div class="fee-each">$4,000</div>
+        <div class="fee-total">$4,000</div>
+      </div>
+
+      <div class="fee-row">
+        <div class="fee-who">Two people<small>Couples, or a parent and child</small></div>
+        <div class="fee-each">$3,500</div>
+        <div class="fee-total">$7,000</div>
+      </div>
+
+      <div class="fee-row fee-row--best">
+        <div class="fee-who">Three to four people<small>Most families land here</small></div>
+        <div class="fee-each">$3,000</div>
+        <div class="fee-total">from $9,000</div>
+      </div>
+
+      <div class="fee-row">
+        <div class="fee-who">Five or more<small>Extended family or a group moving together</small></div>
+        <div class="fee-each">$2,500</div>
+        <div class="fee-total">from $12,500</div>
+      </div>
+    </div>
+
+    <p class="fee-note">Paid in three instalments — at engagement, at visa approval, and at the naturalization filing — so you are never paying years ahead of the work. Government, translation, and apostille costs are separate and passed through at cost.</p>
+  </div>
+</section>
+
+<!-- ============ AUDIENCE ============ -->
+<section class="sec-wash">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Who this is for</p>
+      <h2>Different reasons for moving. Same paperwork.</h2>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-tag">Retirees</div>
+        <h3>Retiring on a pension</h3>
+        <p>A steady pension or social security payment is one of the most straightforward routes into Ecuadorian residency. We confirm the current income threshold, document the income in a form the authorities accept, and handle the rest.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-tag">Remote workers</div>
+        <h3>Working from anywhere</h3>
+        <p>If your income comes from outside Ecuador, there is a category for you — but it carries real presence requirements. We map your travel against the absence limits before you file, not after.</p>
+      </article>
+      <article class="card reveal">
+        <div class="card-tag">Families</div>
+        <h3>Moving as a household</h3>
+        <p>Spouses and dependent children are usually filed alongside the principal applicant. We sequence the applications so nobody's status lapses, and school and healthcare registration follow the cédula.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Questions</p>
+      <h2>The things people ask first.</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>How long before I actually hold an Ecuadorian passport?</summary>
+        <p>Plan on a little over three years. Naturalization requires a set period of legal residency first, and the visa stage adds a few months at the front end. Timelines also move with processing queues, so we give you a calendar with real dates rather than a promise.</p>
+      </details>
+      <details>
+        <summary>Do I have to give up my current citizenship?</summary>
+        <p>Ecuador permits dual nationality and does not ask you to renounce another passport. Whether <em>your</em> country allows you to hold a second nationality is a question for that country — check it before you file, and we'll flag it if it looks like an issue.</p>
+      </details>
+      <details>
+        <summary>Do I need to speak Spanish?</summary>
+        <p>Not for residency. Naturalization includes an interview covering Spanish and Ecuadorian civics and history, and we prepare you for it well before the date. You have three years of living here to get ready.</p>
+      </details>
+      <details>
+        <summary>How much time do I actually have to spend in Ecuador?</summary>
+        <p>More than most people expect. Residency carries limits on how long you can be out of the country, and exceeding them can cost you your status or restart your clock. We track your days for the entire period and warn you before a trip becomes a problem.</p>
+      </details>
+      <details>
+        <summary>Are you a law firm?</summary>
+        <p>No. This is an independent consultancy. We prepare, coordinate, and file, and we work alongside licensed Ecuadorian attorneys and notaries where a step legally requires one — their fees are separate and quoted before anything is engaged.</p>
+      </details>
+      <details>
+        <summary>What if my application is refused?</summary>
+        <p>We tell you at the assessment stage if we don't believe you qualify, and you don't proceed. If an application we filed is refused on grounds we should have caught, we refile at no additional consulting fee.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Get started</p>
+      <h2>Book a consultation.</h2>
+      <p class="lede">Tell us who's moving and why. You'll get a straight answer on which category fits, what it will cost in total, and how long it will take.</p>
+      <dl class="contact-aside">
+        <!-- REPLACE: real contact details -->
+        <dt>Email</dt>
+        <dd><a href="mailto:enriquevillegas78@icloud.com">enriquevillegas78@icloud.com</a></dd>
+        <dt>WhatsApp</dt>
+        <dd><a href="https://wa.me/593000000000">+593 00 000 0000</a></dd>
+        <dt>Consultations</dt>
+        <dd>Monday–Friday, by appointment (ECT / UTC−5)</dd>
+      </dl>
+    </div>
+
+    <div>
+      <!-- Sends via Formspree (emails you) AND saves a backup copy in Supabase -->
+      <form id="consult-form" action="https://formspree.io/f/xvzeyvog" method="POST">
+        <p class="hp"><label>Leave this blank <input name="_gotcha" tabindex="-1"></label></p>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="nationality">Current nationality</label>
+            <input id="nationality" name="nationality" type="text">
+          </div>
+          <div class="field">
+            <label for="people">How many people</label>
+            <select id="people" name="people">
+              <option>Just me</option>
+              <option>Two of us</option>
+              <option>Three to four</option>
+              <option>Five or more</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="basis">Likely basis for your visa</label>
+          <select id="basis" name="basis">
+            <option>Pension or retirement income</option>
+            <option>Remote work or foreign income</option>
+            <option>Investment</option>
+            <option>Professional degree</option>
+            <option>Family in Ecuador</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Anything we should know</label>
+          <textarea id="message" name="message" placeholder="Timeline, dependants, previous applications, questions."></textarea>
+        </div>
+
+        <button class="form-btn" id="consult-submit" type="submit">Send my details</button>
+        <p class="form-fine">We reply within two business days. Your details are used only to answer your enquiry.</p>
+        <p id="consult-status" role="status" style="display:none;margin:14px 0 0;padding:12px 14px;border-radius:2px;font-size:14.5px;"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <span class="brand-name">Andina Pathways</span><!-- REPLACE: firm name -->
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#pathway">The pathway</a>
+        <a href="#included">What's included</a>
+        <a href="#fees">Fees</a>
+        <a href="#faq">Questions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="disclaimer">
+      <!-- REPLACE: firm name, year, and confirm this wording with the client -->
+      © <span id="yr">2026</span> Andina Pathways. This site is general information about Ecuadorian immigration procedure and is not legal advice. We are an independent immigration consultancy, not a law firm, and no consultant–client relationship is created by using this site or submitting the form. Requirements, income thresholds, and processing times are set by the Ecuadorian government and change without notice; everything here is confirmed against current rules at your consultation.
+    </p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Supabase project: ecuadorpath-consulting — public key only allows INSERT (see RLS policy)
+  // Used as a silent backup copy only; Formspree is what actually notifies you by email.
+  var SUPABASE_URL = 'https://mhoewulxbxbzynrloqig.supabase.co';
+  var SUPABASE_KEY = 'sb_publishable_pMfALqWRuMk3BcP0nwMaiQ_cUL9Ghgv';
+
+  var cForm = document.getElementById('consult-form');
+  if (cForm) {
+    var cBtn = document.getElementById('consult-submit');
+    var cStatus = document.getElementById('consult-status');
+    cForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // honeypot: if this hidden field got filled in, silently drop it
+      if (cForm.querySelector('[name="_gotcha"]').value) return;
+
+      cBtn.disabled = true;
+      cBtn.textContent = 'Sending…';
+      cStatus.style.display = 'none';
+
+      var fd = new FormData(cForm);
+      var payload = {
+        name: fd.get('name') || '',
+        email: fd.get('email') || '',
+        nationality: fd.get('nationality') || '',
+        people: fd.get('people') || '',
+        basis: fd.get('basis') || '',
+        message: fd.get('message') || ''
+      };
+
+      // Backup copy to Supabase — fire and forget, never blocks or fails the real send
+      fetch(SUPABASE_URL + '/rest/v1/consultation_submissions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SUPABASE_KEY,
+          'Authorization': 'Bearer ' + SUPABASE_KEY,
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify(payload)
+      }).catch(function () { /* backup failing silently is fine — Formspree is the real send */ });
+
+      // Actual send: Formspree, which emails you
+      fetch(cForm.action, {
+        method: 'POST',
+        body: fd,
+        headers: { 'Accept': 'application/json' }
+      }).then(function (res) {
+        if (res.ok) {
+          cStatus.textContent = "Sent — we'll reply within two business days.";
+          cStatus.style.background = 'rgba(80,180,120,.15)';
+          cStatus.style.color = '#BFEFD2';
+          cStatus.style.display = 'block';
+          cForm.reset();
+          cBtn.textContent = 'Send my details';
+          cBtn.disabled = false;
+        } else {
+          return res.json().then(function (data) { throw data; });
+        }
+      }).catch(function () {
+        cStatus.textContent = "Something went wrong — please email us directly instead.";
+        cStatus.style.background = 'rgba(220,90,90,.15)';
+        cStatus.style.color = '#F5C6C6';
+        cStatus.style.display = 'block';
+        cBtn.textContent = 'Send my details';
+        cBtn.disabled = false;
+      });
+    });
+  }
+
+  var items = document.querySelectorAll('.reveal');
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -60px 0px' });
+    items.forEach(function(el){ io.observe(el); });
+  }
+</script>
+
+</body>
+</html>
